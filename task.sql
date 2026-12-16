@@ -47,5 +47,8 @@ CREATE TABLE Users (
     Email VARCHAR(100),
     PRIMARY KEY (ID)
 );
+--rollback DROP TABLE Users;
 
+--changeset mate.acamemy:6 labels:0.0.3
 CREATE INDEX Email ON Users (Email);
+--rollback DROP INDEX Email ON Users;
